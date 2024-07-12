@@ -17,6 +17,12 @@ The Tool Rental Service is simple tool rental application.
 * Clerks may give customers a discount that is applied to the total daily charges to reduce the final
 charge.
 
+## High Level Design and Solution
+### Class Diagram
+
+![image](https://github.com/user-attachments/assets/3dfdc0ea-818d-4880-99dc-72b857857f98)
+
+
 
 
 
