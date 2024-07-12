@@ -20,7 +20,8 @@ charge.
 ## High Level Design and Solution
 ### Class Diagram
 
-![image](https://github.com/user-attachments/assets/3dfdc0ea-818d-4880-99dc-72b857857f98)
+![image](https://github.com/user-attachments/assets/0eb41cde-dd15-4774-a58c-5d7c6ec77238)
+
 
 
 
