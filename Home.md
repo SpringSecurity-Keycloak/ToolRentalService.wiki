@@ -493,7 +493,15 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 ```
 </details>
 
-### Sample Request/Response to checkout and create a rental agreemen
+### Sample Request/Response to checkout and create a rental agreement
+
+The service responds with the below error codes for invalid inputs
+| Error Condition  | Response Code and Desciption |
+| ------------- | ------------- |
+| Unknown Tool Code  | Http 400 Bad Request Invalid tool code  |
+| Invalid or missing checkout date  | Http 400 Bad Invalid or missing checkout date  |
+| Invalid discount percent  | Http 400 Bad Invalid discount %. Please enter a value between 0-100  |
+
 <details>
 <summary>Request to checkout and create a rental agreement </summary>
 
