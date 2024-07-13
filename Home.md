@@ -496,7 +496,7 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 ```
 </details>
 
-### Sample Request/Response to fetch pricing details for a tool
+### Sample Request/Response to checkout and create a rental agreemen
 <details>
 <summary>Request to checkout and create a rental agreement </summary>
 
