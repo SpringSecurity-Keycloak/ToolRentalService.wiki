@@ -3,7 +3,7 @@
 | Table of Contents| 
 | ----------- |
 | - [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)      |
-| Paragraph   |
+| - [High Level Design|
 
 | Table of Contents |
 ---------------------
