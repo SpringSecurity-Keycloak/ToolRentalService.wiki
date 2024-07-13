@@ -35,7 +35,7 @@ charge.
   * Operation to add/update pricing details per tool [Future state]
   * Operation to checkout and create a rental agreement per tool
 * Each operation should validate user entered input and throw `HTTP BAD Request` for validation errors
-* The service should follow an API First approach while adding new functionality. See [API First Design approach](https://www.postman.com/api-first/) for more details
+* The service should follow an API First Design approach while adding new functionality. See [API First Design approach](https://www.postman.com/api-first/) for more details
 * The service should auto-generate Spring REST code using the supplied Open API file. The OpenAPI file is available [here](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-openapi-specification)
 
 ### Class Diagram
