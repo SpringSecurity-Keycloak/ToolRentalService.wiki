@@ -20,6 +20,9 @@
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#openapi-specification">OpenApi Specification</a>
              <ul>
                 <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-openapi-specification">OpenAPI Specification</a></li>
+                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-all-available-tools">Request/Response for retrieving all tools available for rent</a></li>
+                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-pricing-details-for-a-tool-1">Request/Response for retrieving pricing details for a tool</a></li>
+                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-openapi-specification">OpenAPI Specification</a></li>
              </ul>
           </li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#error-handling">Error Handling</a></li>
@@ -29,17 +32,6 @@
   </tbody>
 </table>
 
-- [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)
-- [Design](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#high-level-design-and-solution)
-  - [Class Diagram](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#class-diagram)
-  - [Sequence Diagram : Fetch All Tools available for Rental](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sequence-diagram--fetch-all-tools-available-for-rental)
-  - [Sequence Diagram : Fetch Pricing Details for each Tool](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sequence-diagram--fetch-pricing-details-for-each-tool)
-  - [Sequence Diagram : Checkout a tool for rental](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sequence-diagram--checkout-a-tool-for-rental)
-- [OpenAPI Specification](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#openapi-specification)
-  - [Sample OpenAPI](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-openapi-specification)
-  - [Request/Response for Fetch All Available tools](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-all-available-tools)
-  - [Request/Response for Pricing Details per tool](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-all-available-tools)
-  - [Request/Response to create a rental agreement](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-pricing-details-for-a-tool-1)
 - [Error Handling](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#error-handling)
 
 
