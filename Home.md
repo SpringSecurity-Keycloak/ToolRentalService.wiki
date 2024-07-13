@@ -2,8 +2,9 @@
 
 | Table of Contents| 
 | ----------- |
-| - [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)      |
-| - [High Level Design](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#high-level-design-and-solution)|
+| * [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)      |
+| * [High Level Design](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#high-level-design-and-solution)|
+|   * [Class Diagram](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#class-diagram)|
 
 
 ## Overview
