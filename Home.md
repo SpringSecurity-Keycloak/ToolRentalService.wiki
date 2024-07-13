@@ -5,12 +5,6 @@
 | - [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)      |
 | - [High Level Design](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#high-level-design-and-solution)|
 
-| Table of Contents |
----------------------
-|- [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)|
-|- [Indent](#indent)|
-|- [Center](#center)|
-|- [Color](#color)|
 
 ## Overview
 The Tool Rental Service is simple tool rental application.
