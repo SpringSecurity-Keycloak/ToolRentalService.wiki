@@ -54,6 +54,28 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 ***
 
+## Error Handling
+* All business errors should be wrapped in an `ValidationException` class
+* Communicate business exception as HTTP 400 Bad Request
+
+Sample error handling Spring-based RestService . Reference [Error Handling for Spring Rest Services](https://www.baeldung.com/exception-handling-for-rest-with-spring#controlleradvice)
+
+```java
+@ControllerAdvice
+public class RestResponseEntityExceptionHandler 
+  extends ResponseEntityExceptionHandler {
+
+    @ExceptionHandler(value 
+      = { ValidationException.class })
+    protected ResponseEntity<Object> handleConflict(
+      RuntimeException ex, WebRequest request) {
+        String bodyOfResponse = "This should be application specific";
+        return handleExceptionInternal(ex, bodyOfResponse, 
+          new HttpHeaders(), HttpStatus.BAD_REQUEST, request);
+    }
+}`
+
+
 
 
 
