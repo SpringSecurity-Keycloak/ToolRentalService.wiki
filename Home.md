@@ -442,6 +442,29 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 </details>
 
+### Sample Request/Response to fetch pricing details for a tool
+<details>
+<summary>Request to fetch pricing details for a tool </summary>
+
+<p>The below curl command can be used to fetch all available tools</p>
+
+`curl --location --globoff '{{baseUrl}}/api/v1/tool/:CHNS/rentalprice' \
+--header 'Accept: application/json'`
+
+</details>
+<details>
+<summary>Response to fetch pricing details for a tool </summary>
+
+```json
+{
+  "code": "CHNS",
+  "daily_charge": "2.99",
+  "holiday_charge": "true",
+  "weekend_charge": "false"
+}
+```
+</details>
+
 ## Error Handling
 * All business errors should be wrapped in an `ValidationException` class
 * Communicate business exception as HTTP 400 Bad Request
