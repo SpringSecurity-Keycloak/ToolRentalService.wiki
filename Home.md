@@ -73,7 +73,8 @@ public class RestResponseEntityExceptionHandler
         return handleExceptionInternal(ex, bodyOfResponse, 
           new HttpHeaders(), HttpStatus.BAD_REQUEST, request);
     }
-}`
+}
+```
 
 
 
