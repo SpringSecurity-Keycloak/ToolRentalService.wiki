@@ -1,5 +1,10 @@
 # ToolRentalService
 
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title |
+| Paragraph   | First paragraph. <br><br> Second paragraph. |
+
 | Table of Contents |
 ---------------------
 |- [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)|
