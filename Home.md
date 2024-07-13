@@ -399,7 +399,15 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 ### Sample Response to fetch all available tools
 <details>
-<summary>Fetch All Available tools</Summary>
+<summary>Request to fetch all tools available for rent </summary>
+The below curl command can be used to fetch all available tools
+
+`curl --location 'http://localhost:3000/api/v1/tool' \
+--header 'Accept: application/json'`
+
+</details>
+<details>
+<summary>Fetch All Available tools Response</Summary>
 
 ```json
 [
