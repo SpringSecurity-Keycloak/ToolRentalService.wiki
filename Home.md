@@ -1,12 +1,5 @@
 # ToolRentalService
 
-| Table of Contents| 
-| ----------- |
-| * [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)      |
-| * [High Level Design](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#high-level-design-and-solution)|
-|   * [Class Diagram](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#class-diagram)|
-
-
 ## Overview
 The Tool Rental Service is simple tool rental application.
 * The application is a point-of-sale tool for a store, like Home Depot, that rents big tools.
