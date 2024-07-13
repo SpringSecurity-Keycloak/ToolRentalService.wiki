@@ -397,6 +397,36 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 </details>
 
+### Sample Response to fetch all available tools
+<details>
+<summary></Summary>
+```json
+[
+    {
+        "code": "CHNS",
+        "type": "Chainsaw",
+        "brand": "Stihl"
+    },
+    {
+        "code": "LADW",
+        "type": "Ladder",
+        "brand": "Werner"
+    },
+    {
+        "code": "JAKD",
+        "type": "Jackhammer",
+        "brand": "DeWalt"
+    },
+    {
+        "code": "JAKR",
+        "type": "Jackhammer",
+        "brand": "Ridgid"
+    }
+]
+```
+
+</details
+
 ## Error Handling
 * All business errors should be wrapped in an `ValidationException` class
 * Communicate business exception as HTTP 400 Bad Request
