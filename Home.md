@@ -1,5 +1,10 @@
 # ToolRentalService
 
+## Table of Contents
+- [Overview](#-overview)
+- [Design](#-high-level-design-and-solution)
+
+
 ## Overview
 The Tool Rental Service is simple tool rental application.
 * The application is a point-of-sale tool for a store, like Home Depot, that rents big tools.
