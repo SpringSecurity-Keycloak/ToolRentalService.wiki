@@ -32,9 +32,6 @@
   </tbody>
 </table>
 
-- [Error Handling](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#error-handling)
-
-
 ## Overview
 The Tool Rental Service is simple tool rental application with the below features:
 * Customers rent a tool for a specified number of days.
