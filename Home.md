@@ -400,7 +400,8 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 ### Sample Request/Response to fetch all available tools
 <details>
 <summary>Request to fetch all tools available for rent </summary>
-The below curl command can be used to fetch all available tools
+
+<p>The below curl command can be used to fetch all available tools</p>
 
 `curl --location 'http://localhost:3000/api/v1/tool' \
 --header 'Accept: application/json'`
@@ -409,7 +410,7 @@ The below curl command can be used to fetch all available tools
 <details>
 <summary>Fetch All Available tools Response</Summary>
 
-The service should respond back with the below json:
+<p> The service should respond back with the below json: </p>
 
 ```json
 [
