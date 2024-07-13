@@ -6,6 +6,7 @@
 | * [High Level Design](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#high-level-design-and-solution)|
 |   * [Class Diagram](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#class-diagram)|
 
+* auto-gen TOC:
 
 ## Overview
 The Tool Rental Service is simple tool rental application.
