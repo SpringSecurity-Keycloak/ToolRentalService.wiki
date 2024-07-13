@@ -24,6 +24,12 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 ![image](https://github.com/user-attachments/assets/0eb41cde-dd15-4774-a58c-5d7c6ec77238)
 
+### Sequence Diagram : Fetch All Tools available for Rental
+
+![image](https://github.com/user-attachments/assets/c4b81a2c-ed5b-44e3-a98d-32180502f76c)
+
+
+
 
 
 
