@@ -32,28 +32,39 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
   * RentalRequestRepository to persist each rental request in the database
   * RentalAgreementRepository to persist rental agreements in the database
 
+<details>
+<summary>Class Diagram</summary>
 ![image](https://github.com/user-attachments/assets/0eb41cde-dd15-4774-a58c-5d7c6ec77238)
 
-***
+</details>
+
 
 
 ### Sequence Diagram : Fetch All Tools available for Rental
+<details>
+<summary>Sequence diagram for fetching all tools available for rent in the system</summary>
 
 ![image](https://github.com/user-attachments/assets/c4b81a2c-ed5b-44e3-a98d-32180502f76c)
-
-***
+</details>
 
 ### Sequence Diagram : Fetch Pricing Details for each Tool
 
+<details>
+<summary>Sequence diagram for fetching pricing details per tool</summary>
+
 ![image](https://github.com/user-attachments/assets/c9e58cac-6875-45e6-a7db-8377021cd950)
 
-***
+</details>
+
 
 ### Sequence Diagram : Checkout a tool for rental
 
-![image](https://github.com/user-attachments/assets/9e619411-4635-4302-94fa-602a9e53133f)
+<details>
+<summary>Sequence Diagram to checkout out a tool for rent</summary>
 
-***
+![image](https://github.com/user-attachments/assets/9e619411-4635-4302-94fa-602a9e53133f)
+</details>
+
 
 ## Error Handling
 * All business errors should be wrapped in an `ValidationException` class
