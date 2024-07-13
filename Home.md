@@ -397,7 +397,7 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 </details>
 
-### Sample Response to fetch all available tools
+### Sample Request/Response to fetch all available tools
 <details>
 <summary>Request to fetch all tools available for rent </summary>
 The below curl command can be used to fetch all available tools
@@ -408,6 +408,8 @@ The below curl command can be used to fetch all available tools
 </details>
 <details>
 <summary>Fetch All Available tools Response</Summary>
+
+The service should respond back with the below json:
 
 ```json
 [
