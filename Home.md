@@ -12,7 +12,7 @@
   - [Sample OpenAPI](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-openapi-specification)
   - [Request/Response for Fetch All Available tools](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-all-available-tools)
   - [Request/Response for Pricing Details per tool](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-all-available-tools)
-  - [Request/Response to create a rental agreementl](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-pricing-details-for-a-tool-1)
+  - [Request/Response to create a rental agreement](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-pricing-details-for-a-tool-1)
 - [Error Handling](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#error-handling)
 
 
