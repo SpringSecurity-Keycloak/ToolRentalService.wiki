@@ -17,8 +17,7 @@
 
 
 ## Overview
-The Tool Rental Service is simple tool rental application.
-* The application is a point-of-sale tool for a store, like Home Depot, that rents big tools.
+The Tool Rental Service is simple tool rental application with the below features:
 * Customers rent a tool for a specified number of days.
 * When a customer checks out a tool, a Rental Agreement is produced.
 * The store charges a daily rental fee, whose amount is different for each tool type.
