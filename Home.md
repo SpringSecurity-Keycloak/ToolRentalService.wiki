@@ -1,9 +1,9 @@
 # ToolRentalService
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title |
-| Paragraph   | First paragraph. <br><br> Second paragraph. |
+| Syntax      | 
+| ----------- |
+| Header      |
+| Paragraph   |
 
 | Table of Contents |
 ---------------------
