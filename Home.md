@@ -34,6 +34,7 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 <details>
 <summary>Class Diagram</summary>
+
 ![image](https://github.com/user-attachments/assets/0eb41cde-dd15-4774-a58c-5d7c6ec77238)
 
 </details>
