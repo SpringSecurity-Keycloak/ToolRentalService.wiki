@@ -399,7 +399,8 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 ### Sample Response to fetch all available tools
 <details>
-<summary></Summary>
+<summary>Fetch All Available toos</Summary>
+
 ```json
 [
     {
