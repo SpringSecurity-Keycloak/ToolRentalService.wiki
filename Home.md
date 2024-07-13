@@ -7,6 +7,7 @@
   - [Sequence Diagram : Fetch All Tools available for Rental](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sequence-diagram--fetch-all-tools-available-for-rental)
   - [Sequence Diagram : Fetch Pricing Details for each Tool](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sequence-diagram--fetch-pricing-details-for-each-tool)
   - [Sequence Diagram : Checkout a tool for rental](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sequence-diagram--checkout-a-tool-for-rental)
+- [Error Handling](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#error-handling)
 
 
 ## Overview
