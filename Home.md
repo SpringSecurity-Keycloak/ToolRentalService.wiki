@@ -25,9 +25,9 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 * Create an RentalAgreementService service that implements the API functionality
 * Create JPA repository classes to interface with the database
   * ToolRepository to fetch available tools from the database
-- ToolPriceRepository to fetch pricing details about a tool
-- RentalRequestRepository to persist each rental request in the database
-- RentalAgreementRepository to persist rental agreements in the database
+  * ToolPriceRepository to fetch pricing details about a tool
+  * RentalRequestRepository to persist each rental request in the database
+  * RentalAgreementRepository to persist rental agreements in the database
 
 ![image](https://github.com/user-attachments/assets/0eb41cde-dd15-4774-a58c-5d7c6ec77238)
 
