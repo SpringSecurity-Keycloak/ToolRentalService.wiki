@@ -1,6 +1,6 @@
 # ToolRentalService
 
-| Syntax      | 
+| Table of Contents| 
 | ----------- |
 | Header      |
 | Paragraph   |
