@@ -399,7 +399,7 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 ### Sample Response to fetch all available tools
 <details>
-<summary>Fetch All Available toos</Summary>
+<summary>Fetch All Available tools</Summary>
 
 ```json
 [
@@ -426,7 +426,7 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 ]
 ```
 
-</details
+</details>
 
 ## Error Handling
 * All business errors should be wrapped in an `ValidationException` class
