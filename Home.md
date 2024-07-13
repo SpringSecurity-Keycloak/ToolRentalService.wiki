@@ -1,4 +1,5 @@
-# ToolRentalService
+<h1 align="center"> Tool Rental Service </h1>
+<h3 align="center"> A simple tool rental application </h3>
 
 ## Table of Contents
 - [Overview](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview)
