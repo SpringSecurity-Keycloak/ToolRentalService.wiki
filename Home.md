@@ -180,29 +180,14 @@ classDiagram
 ### Fetch All Tools available for Rental
 Please see [Fetch all tools available for rent](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Get-All-Available-tools)
 
-<details>
-<summary>Sequence diagram for fetching all tools available for rent in the system</summary>
+### Fetch Pricing Details for each Tool
 
-![image](https://github.com/user-attachments/assets/c4b81a2c-ed5b-44e3-a98d-32180502f76c)
-</details>
-
-### Sequence Diagram : Fetch Pricing Details for each Tool
-
-<details>
-<summary>Sequence diagram for fetching pricing details per tool</summary>
-
-![image](https://github.com/user-attachments/assets/c9e58cac-6875-45e6-a7db-8377021cd950)
-
-</details>
+Please see [Fetch Pricing Details for each Tool](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Fetch-Pricing-Details-for-A-Tool)
 
 
-### Sequence Diagram : Checkout a tool for rental
+### Checkout a tool for rental
 
-<details>
-<summary>Sequence Diagram to checkout out a tool for rent</summary>
-
-![image](https://github.com/user-attachments/assets/9e619411-4635-4302-94fa-602a9e53133f)
-</details>
+Please see [Checkout a tool for rental](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Checkout-a-tool-for-rent)
 
 ## OpenAPI Specification
 ### Sample OpenAPI Specification
