@@ -18,7 +18,9 @@
 </table>
 
 ## Overview
-The Get All Available tools operation fetches all tools available for rent in the system
+The Get All Available tools operation fetches all tools available for rent in the system. Currently:
+- The valid tools available for rent is loaded in the database during service startup
+- Later revisions would have a CRUD API to add/remove tools at runtime
 
 ## Sample Request/Response
 
