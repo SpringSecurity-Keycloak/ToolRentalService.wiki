@@ -14,8 +14,8 @@
              <ul>
                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#class-diagram">Class Diagram</a></li>
                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#fetch-all-tools-available-for-rental">Fetch all tools available for rent</a></li>
-               <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sequence-diagram--fetch-pricing-details-for-each-tool">Sequence Diagram: Fetch pricing details for requested tool</a></li>
-               <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sequence-diagram--checkout-a-tool-for-rental">Sequence Diagram: Checkout requested tool for rental</a></li>
+               <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#fetch-pricing-details-for-each-tool">Fetch pricing details for requested tool</a></li>
+               <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#checkout-a-tool-for-rental">Checkout requested tool for rental</a></li>
              </ul>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#openapi-specification">OpenApi Specification</a>
              <ul>
