@@ -87,10 +87,10 @@ classDiagram
         }
     }
 
-    ToolRentalAPI <-- Tool
-    ToolRentalAPI <-- ToolRentalPrice
-    ToolRentalAPI <-- RentalRequest
-    ToolRentalAPI <-- RentalAgreement
+    Tool <-- ToolRentalAPI
+    ToolRentalPrice <-- ToolRentalAPI
+    RentalRequest <-- ToolRentalAPI
+    RentalAgreement <-- ToolRentalAPI
     ToolRentalAPI <|-- AbstractController
 
     namespace ServiceClasses {
