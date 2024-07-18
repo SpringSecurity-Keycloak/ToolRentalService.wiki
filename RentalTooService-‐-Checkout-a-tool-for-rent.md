@@ -24,24 +24,53 @@ The Get Pricing Details for tool operation fetches the pricing details for a par
 - Details on whether the rent is charged on weekdays, weekends and holidays
 
 ## Sample Request/Response
+
 <details>
-<summary>Request to fetch pricing details for a tool </summary>
+<summary>Request to checkout and create a rental agreement </summary>
 
-<p>The below curl command can be used to fetch all available tools</p>
+<p>The below curl command can be used to checkout and create a rental agreement </p>
 
-`curl --location --globoff '{{baseUrl}}/api/v1/tool/:CHNS/rentalprice' \
---header 'Accept: application/json'`
+`curl --location --globoff '{{baseUrl}}/api/v1/tool/CHNS/checkout' \
+--header 'Content-Type: application/json' \
+--header 'Accept: application/json' \
+--data '{
+  "checkout_date": "01/12/2024",
+   "rental_days_count": "10",
+   "tool_code": "CHNS",
+   "discount_percent": "10"
+}'`
 
-</details>
-<details>
-<summary>Response to fetch pricing details for a tool </summary>
 
 ```json
 {
-  "code": "CHNS",
-  "daily_charge": "2.99",
-  "holiday_charge": "true",
-  "weekend_charge": "false"
+  "checkout_date": "01/12/2024",
+   "rental_days_count": "10",
+   "tool_code": "CHNS",
+   "discount_percent": "10"
+}
+```
+
+</details>
+
+<details>
+<summary>Sample Response to checkout and create a rental agreement </summary>
+
+<p>The service should respond back with the below json </p>
+
+```json
+{
+    "tool_code": "CHNS",
+    "tool_type": "Chainsaw",
+    "tool_brand": "Stihl",
+    "rental_days": "10",
+    "checkout_date": "01/12/2024",
+    "due_date": "01/22/2024",
+    "daily_charge": 2.99,
+    "charge_days": 7,
+    "pre_discount_charge": 20.93,
+    "discount_percent": "10%",
+    "discount_amount": 2.09,
+    "final_charge": 18.84
 }
 ```
 </details>
