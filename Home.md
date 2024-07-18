@@ -13,6 +13,7 @@
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#high-level-design-and-solution">Design</a></li>
              <ul>
                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#class-diagram">Class Diagram</a></li>
+               <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#observed-holidays">Observed Holidays</a></li>
                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-openapi-specification">OpenAPI Specification</a></li>
                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#fetch-all-tools-available-for-rental">Fetch all tools available for rent</a></li>
                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#fetch-pricing-details-for-each-tool">Fetch pricing details for requested tool</a></li>
