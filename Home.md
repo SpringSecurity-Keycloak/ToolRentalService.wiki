@@ -91,7 +91,12 @@ classDiagram
     IRentalAgreementService <|-- RentalAgreementService
     class RentalAgreementService{
     }
-    
+    class RentalDurationService{
+    }
+    RentalDurationService <-- RentalAgreementService
+    Weekend <-- RentalDurationService
+    ObserverableHoliday <-- RentalDurationService
+
     IRentalAgreementService <-- AbstractController 
 
     ToolRepository <-- RentalAgreementService
