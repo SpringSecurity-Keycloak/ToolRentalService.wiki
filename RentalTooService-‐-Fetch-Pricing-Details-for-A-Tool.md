@@ -1,4 +1,4 @@
-<h1 align="center"> Get All Available Tools </h1>
+<h1 align="center"> Get Pricing Details for tool </h1>
 
 <table>
   <tbody>
@@ -23,47 +23,28 @@ The Get All Available tools operation fetches all tools available for rent in th
 - Later revisions would have a CRUD API to add/remove tools at runtime
 
 ## Sample Request/Response
-
 <details>
-<summary>Request to fetch all tools available for rent </summary>
+<summary>Request to fetch pricing details for a tool </summary>
 
 <p>The below curl command can be used to fetch all available tools</p>
 
-`curl --location 'http://localhost:3000/api/v1/tool' \
+`curl --location --globoff '{{baseUrl}}/api/v1/tool/:CHNS/rentalprice' \
 --header 'Accept: application/json'`
 
 </details>
 <details>
-<summary>Fetch All Available tools Response</Summary>
-
-<p> The service should respond back with the below json: </p>
+<summary>Response to fetch pricing details for a tool </summary>
 
 ```json
-[
-    {
-        "code": "CHNS",
-        "type": "Chainsaw",
-        "brand": "Stihl"
-    },
-    {
-        "code": "LADW",
-        "type": "Ladder",
-        "brand": "Werner"
-    },
-    {
-        "code": "JAKD",
-        "type": "Jackhammer",
-        "brand": "DeWalt"
-    },
-    {
-        "code": "JAKR",
-        "type": "Jackhammer",
-        "brand": "Ridgid"
-    }
-]
+{
+  "code": "CHNS",
+  "daily_charge": "2.99",
+  "holiday_charge": "true",
+  "weekend_charge": "false"
+}
 ```
-
 </details>
+
 
 ## Sequence diagram
 ```mermaid
