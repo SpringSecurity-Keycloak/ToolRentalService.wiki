@@ -1,4 +1,4 @@
-<h1 align="center"> Get All Available Tool </h1>
+<h1 align="center"> Get All Available Tools </h1>
 
 <table>
   <tbody>
