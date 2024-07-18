@@ -95,9 +95,23 @@ classDiagram
     IRentalAgreementService <-- AbstractController 
 
     ToolRepository <-- RentalAgreementService
+
     ToolPriceRepository <-- RentalAgreementService
     RentalRequestRepository <-- RentalAgreementService
     RentalAgreementRepository <-- RentalAgreementService
+
+    class ToolEntity{
+    }
+    ToolEntity <-- ToolRepository
+    class ToolPriceEntity{
+    }
+    ToolPriceEntity <-- ToolPriceRepository
+    class RentalRequestEntity{
+    }
+    RentalRequestEntity <-- RentalRequestRepository
+    class RentalAgreementEntity{
+    }
+    RentalAgreementEntity <-- RentalAgreementRepository
 
     IHoliday <|-- FourthJuly
     IHoliday <|-- LaborDay
