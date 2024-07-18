@@ -64,6 +64,14 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
   * RentalRequestRepository to persist each rental request in the database
   * RentalAgreementRepository to persist rental agreements in the database
 
+```mermaid
+
+class FourthJuly{
+    
+    +isHoliday()
+}
+```
+
 <details>
 <summary>Class Diagram</summary>
 
