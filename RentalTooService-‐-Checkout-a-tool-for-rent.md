@@ -19,9 +19,13 @@
 </table>
 
 ## Overview
-The Get Pricing Details for tool operation fetches the pricing details for a particular tool, including:
-- The daily rental price 
-- Details on whether the rent is charged on weekdays, weekends and holidays
+The Checkout a tool for rental creates a Rental Agreement for the requested checkout date. As part of this functionality, the operation
+- Checks if the tool requested for checkout is a valid tool 
+- Calculates the rental days and if those days are weekdays, weekends or observed holidays
+- Checks if the tool requested for checkout is available for the requested days
+- Calculates the `pre-discount` price, `the discount` if requested, and the `final price`
+- Saves the rental request
+- Creates and saves the rental agreement
 
 ## Sample Request/Response
 
