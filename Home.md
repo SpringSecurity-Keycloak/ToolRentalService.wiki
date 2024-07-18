@@ -178,6 +178,8 @@ classDiagram
 ```
 
 ### Sequence Diagram : Fetch All Tools available for Rental
+Please see [Fetch all tools available for rent](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Get-All-Available-tools)
+
 <details>
 <summary>Sequence diagram for fetching all tools available for rent in the system</summary>
 
