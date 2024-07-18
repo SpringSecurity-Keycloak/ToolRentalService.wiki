@@ -56,9 +56,9 @@ charge.
 ### Class Diagram
 The Class Diagram includes some classes auto-generated from the OpenApi specification for this service
 * The OpenAPI specification for the Tool Rental Service is available here.
-* Please use a API first approach to implement this service. Use an OpenAPI tool to generate the API related classes
-* Create an RentalAgreementService service that implements the API functionality
-* Create JPA repository classes to interface with the database
+* The service uses an API first approach to implement this service. The Java and Spring annotated REST classes were auto generated from [The Online Swagger Editor](https://editor.swagger.io/)
+* The `AbstractController` clas implements the API interface
+* The below JPA repository classes are used to interface with the database
   * ToolRepository to fetch available tools from the database
   * ToolPriceRepository to fetch pricing details about a tool
   * RentalRequestRepository to persist each rental request in the database
