@@ -70,13 +70,12 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 title: ToolRentalService Class Diagram
 ---
 classDiagram
-   
-    ToolRentalAPI <-- Tool
-    ToolRentalAPI <-- ToolRentalPrice
-    ToolRentalAPI <-- RentalRequest
-    ToolRentalAPI <-- RentalAgreement
-    ToolRentalAPI <|-- AbstractController
-
+    
+   namespace ControllerClasses{
+    
+    class ToolRentalAPI{
+      <<interface>>
+    }
     class Tool{
     }
     class ToolRentalPrice{
@@ -87,6 +86,13 @@ classDiagram
     }
     class AbstractController{
     }
+    }
+
+    ToolRentalAPI <-- Tool
+    ToolRentalAPI <-- ToolRentalPrice
+    ToolRentalAPI <-- RentalRequest
+    ToolRentalAPI <-- RentalAgreement
+    ToolRentalAPI <|-- AbstractController
 
     IRentalAgreementService <|-- RentalAgreementService
     class RentalAgreementService{
