@@ -66,10 +66,31 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
 
 ```mermaid
 
-class FourthJuly{
+---
+title: ToolRentalService Class Diagram
+---
+classDiagram
+   
+    IHoliday <|-- FourthJuly
+    IHoliday <|-- LaborDay
+    IHoliday <|-- Weekend
+    IHoliday <|-- ObserverableHoliday
+    IHoliday: +isHoliday()
     
-    +isHoliday()
-}
+    class FourthJuly{
+        +isHoliday()
+    }
+    class LaborDay{
+        +isHoliday()
+    }
+    class Weekend{
+        +isHoliday()
+    }
+    class ObserverableHoliday{
+        +isHoliday()
+    }
+
+    
 ```
 
 <details>
