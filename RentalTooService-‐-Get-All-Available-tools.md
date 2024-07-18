@@ -32,3 +32,52 @@
 </table>
 
 ## Overview
+The Get All Available tools operation fetches all tools available for rent in the system
+
+## Sample Request/Response
+### Sample Request/Response to fetch all available tools
+<details>
+<summary>Request to fetch all tools available for rent </summary>
+
+<p>The below curl command can be used to fetch all available tools</p>
+
+`curl --location 'http://localhost:3000/api/v1/tool' \
+--header 'Accept: application/json'`
+
+</details>
+<details>
+<summary>Fetch All Available tools Response</Summary>
+
+<p> The service should respond back with the below json: </p>
+
+```json
+[
+    {
+        "code": "CHNS",
+        "type": "Chainsaw",
+        "brand": "Stihl"
+    },
+    {
+        "code": "LADW",
+        "type": "Ladder",
+        "brand": "Werner"
+    },
+    {
+        "code": "JAKD",
+        "type": "Jackhammer",
+        "brand": "DeWalt"
+    },
+    {
+        "code": "JAKR",
+        "type": "Jackhammer",
+        "brand": "Ridgid"
+    }
+]
+```
+
+</details>
+
+
+
+
+## Sequence diagram
