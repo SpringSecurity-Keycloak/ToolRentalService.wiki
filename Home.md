@@ -169,6 +169,25 @@ classDiagram
     IHoliday: +isHoliday()
     
 ```
+### Observed Holidays
+The service currently supports the below holidays:
+- Fourth of July
+- Labor Day
+
+New holidays can be added by following the below steps:
+- Create a new class that implements the `IHoliday` interface
+- Create a instance of this new class and add it to the `ObservedHoliday` class. for e.g to support Memorial Day as an observed holiday:
+
+
+```java
+
+public class ObservedHoliday implements IHoliday{
+    private static final List<IHoliday> observedHolidays = List.of(
+            new FourthJuly(),
+            new LaborDay(),
+            new MemorialDay());
+```
+
 ### Supported Operations
 The below operations are supported by this service
 
