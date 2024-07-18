@@ -169,16 +169,18 @@ classDiagram
     IHoliday: +isHoliday()
     
 ```
+### Supported Operations
+The below operations are supported by this service
 
-### Fetch All Tools available for Rental
+#### Fetch All Tools available for Rental
 Please see [Fetch all tools available for rent](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Get-All-Available-tools)
 
-### Fetch Pricing Details for each Tool
+#### Fetch Pricing Details for each Tool
 
 Please see [Fetch Pricing Details for each Tool](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Fetch-Pricing-Details-for-A-Tool)
 
 
-### Checkout a tool for rental
+#### Checkout a tool for rental
 
 Please see [Checkout a tool for rental](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Checkout-a-tool-for-rent)
 
