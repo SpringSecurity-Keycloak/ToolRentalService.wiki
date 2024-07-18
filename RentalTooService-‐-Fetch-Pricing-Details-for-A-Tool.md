@@ -18,9 +18,9 @@
 </table>
 
 ## Overview
-The Get All Available tools operation fetches all tools available for rent in the system. Currently:
-- The valid tools available for rent is loaded in the database during service startup
-- Later revisions would have a CRUD API to add/remove tools at runtime
+The Get Pricing Details for tool operation fetches the pricing details for a particular tool, including:
+- The daily rental price 
+- Details on whether the rent is charged on weekdays, weekends and holidays
 
 ## Sample Request/Response
 <details>
