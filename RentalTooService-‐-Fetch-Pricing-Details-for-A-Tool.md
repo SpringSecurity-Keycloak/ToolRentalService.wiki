@@ -49,8 +49,14 @@ The Get Pricing Details for tool operation fetches the pricing details for a par
 ## Sequence diagram
 ```mermaid
 sequenceDiagram
-    AbstractController->>+RentalAgreementService: Fetch all available tools
-    RentalAgreementService->>+ToolRepository: Fetch all available tools
-    ToolRepository-->>-RentalAgreementService: List of all available tools
-    RentalAgreementService-->>-AbstractController: List of all available tools
+    AbstractController->>+RentalAgreementService: Fetch pricing details for tool code
+    RentalAgreementService->>+ToolPriceRepository: Fetch pricing details for tool code
+      
+    ToolPriceRepository-->>-RentalAgreementService: pricing details
+    alt invalid tool code
+        RentalAgreementService->>ToolPriceRepository: Fetch pricing details for tool code
+        ToolPriceRepository->>RentalAgreementService: Tool code not found
+        RentalAgreementService ->> RentalAgreementService: Throw ValidationException
+      end
+    RentalAgreementService-->>-AbstractController: pricing details
 ```
