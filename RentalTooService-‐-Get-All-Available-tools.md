@@ -8,9 +8,9 @@
     <tr>
       <td> 
         <ul>
-          <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview">Overview</a></li>
+          <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Get-All-Available-tools#overview">Overview</a></li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Get-All-Available-tools#sample-requestresponse">Sample Request/Response</a></li>
-          <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#overview">Sequence Diagram</a></li>
+          <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Get-All-Available-tools#sequence-diagram">Sequence Diagram</a></li>
         </ul>
       </td>
     </tr>
