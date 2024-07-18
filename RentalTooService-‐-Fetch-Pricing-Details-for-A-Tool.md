@@ -60,3 +60,6 @@ sequenceDiagram
       end
     RentalAgreementService-->>-AbstractController: pricing details
 ```
+
+## Exception
+The operation throws a ValidationException if called with an invalid tool code
