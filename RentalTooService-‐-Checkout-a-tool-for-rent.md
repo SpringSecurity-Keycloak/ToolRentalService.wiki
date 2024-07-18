@@ -79,7 +79,7 @@ The Get Pricing Details for tool operation fetches the pricing details for a par
 ## Sequence diagram
 ```mermaid
 sequenceDiagram
-    AbstractController->>+RentalAgreementService: Fetch pricing details for tool code
+    AbstractController->>+RentalAgreementService: Create Rental Agreement for tool code
     RentalAgreementService->>+ToolPriceRepository: Fetch pricing details for tool code
       
     ToolPriceRepository-->>-RentalAgreementService: pricing details
@@ -88,7 +88,22 @@ sequenceDiagram
         ToolPriceRepository->>RentalAgreementService: Tool code not found
         RentalAgreementService ->> RentalAgreementService: Throw ValidationException
       end
-    RentalAgreementService-->>-AbstractController: pricing details
+
+   RentalAgreementService-->>+RentalDurationService: Calculate Rental Dates
+   RentalDurationService-->>-RentalAgreementService: Rental dates
+
+   RentalAgreementService->>RentalAgreementService: Is tool available for Rental?
+   alt Tool is unavailable
+        RentalAgreementService ->> RentalAgreementService: Throw ValidationException
+   end
+
+   RentalAgreementService->>+RentalRequestRepository: Create and save rental request
+   RentalRequestRepository-->>-RentalAgreementService: Rental Request
+   RentalAgreementService->>RentalAgreementService: calculate Rental price with discounts
+   RentalAgreementService->>+RentalAgreementRepository: Creat and Save Rental Agreement
+   RentalAgreementRepository->>-RentalAgreementService: Rental Agreement
+   RentalAgreementService-->>-AbstractController: Rental Agreement
+
 ```
 
 ## Exception
