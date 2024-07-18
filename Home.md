@@ -177,15 +177,6 @@ classDiagram
     
 ```
 
-<details>
-<summary>Class Diagram</summary>
-
-![image](https://github.com/user-attachments/assets/0eb41cde-dd15-4774-a58c-5d7c6ec77238)
-
-</details>
-
-
-
 ### Sequence Diagram : Fetch All Tools available for Rental
 <details>
 <summary>Sequence diagram for fetching all tools available for rent in the system</summary>
