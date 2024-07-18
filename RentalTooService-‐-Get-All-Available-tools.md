@@ -35,7 +35,7 @@
 The Get All Available tools operation fetches all tools available for rent in the system
 
 ## Sample Request/Response
-### Sample Request/Response to fetch all available tools
+
 <details>
 <summary>Request to fetch all tools available for rent </summary>
 
@@ -77,7 +77,11 @@ The Get All Available tools operation fetches all tools available for rent in th
 
 </details>
 
-
-
-
 ## Sequence diagram
+```mermaid
+sequenceDiagram
+    AbstractController->>+RentalAgreementService: Fetch all available tools
+    RentalAgreementService->>+ToolRepository: Fetch all available tools
+    ToolRepository-->>-RentalAgreementService: List of all available tools
+    RentalAgreementService-->>-AbstractController: List of all available tools
+```
