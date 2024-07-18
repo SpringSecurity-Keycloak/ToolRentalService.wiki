@@ -104,25 +104,42 @@ classDiagram
     ObserverableHoliday <-- RentalDurationService
 
     IRentalAgreementService <-- AbstractController 
-
+    
+    namespace PersistenceClasses {
+    
+    class ToolRepository { 
+      <<interface>>
+    }
+     class ToolPriceRepository { 
+      <<interface>>
+    }
+    class RentalRequestRepository { 
+      <<interface>>
+    }
+    class RentalAgreementRepository { 
+      <<interface>>
+    }   
+    class ToolEntity{
+    }
+    
+    class ToolPriceEntity{
+    }
+    
+    class RentalRequestEntity{
+    }
+    
+    class RentalAgreementEntity{
+    }
+    
+    }
     ToolRepository <-- RentalAgreementService
-
     ToolPriceRepository <-- RentalAgreementService
     RentalRequestRepository <-- RentalAgreementService
     RentalAgreementRepository <-- RentalAgreementService
-
-    class ToolEntity{
-    }
-    ToolEntity <-- ToolRepository
-    class ToolPriceEntity{
-    }
-    ToolPriceEntity <-- ToolPriceRepository
-    class RentalRequestEntity{
-    }
-    RentalRequestEntity <-- RentalRequestRepository
-    class RentalAgreementEntity{
-    }
     RentalAgreementEntity <-- RentalAgreementRepository
+    RentalRequestEntity <-- RentalRequestRepository
+    ToolPriceEntity <-- ToolPriceRepository
+    ToolEntity <-- ToolRepository
 
     IHoliday <|-- FourthJuly
     IHoliday <|-- LaborDay
