@@ -73,19 +73,19 @@ classDiagram
     
    namespace ControllerClasses{
     
-    class ToolRentalAPI{
-      <<interface>>
-    }
-    class Tool{
-    }
-    class ToolRentalPrice{
-    }
-    class RentalRequest{
-    }
-    class RentalAgreement{
-    }
-    class AbstractController{
-    }
+        class ToolRentalAPI{
+        <<interface>>
+        }
+        class Tool{
+        }
+        class ToolRentalPrice{
+        }
+        class RentalRequest{
+        }
+        class RentalAgreement{
+        }
+        class AbstractController{
+        }
     }
 
     ToolRentalAPI <-- Tool
@@ -94,44 +94,66 @@ classDiagram
     ToolRentalAPI <-- RentalAgreement
     ToolRentalAPI <|-- AbstractController
 
-    IRentalAgreementService <|-- RentalAgreementService
-    class RentalAgreementService{
+    namespace ServiceClasses {
+        class IRentalAgreementService {
+        <<interface>>
+        }
+        class IHoliday {
+            <<interface>>
+        }
+        class FourthJuly{
+            +isHoliday()
+        }
+        class LaborDay{
+            +isHoliday()
+        }
+        class Weekend{
+            +isHoliday()
+        }
+        class ObserverableHoliday{
+            +isHoliday()
+        }
+        class RentalAgreementService{
+        }
+        class RentalDurationService{
+        }
     }
-    class RentalDurationService{
-    }
+
     RentalDurationService <-- RentalAgreementService
     Weekend <-- RentalDurationService
     ObserverableHoliday <-- RentalDurationService
 
+    IRentalAgreementService <|-- RentalAgreementService
     IRentalAgreementService <-- AbstractController 
     
     namespace PersistenceClasses {
     
-    class ToolRepository { 
-      <<interface>>
-    }
-     class ToolPriceRepository { 
-      <<interface>>
-    }
-    class RentalRequestRepository { 
-      <<interface>>
-    }
-    class RentalAgreementRepository { 
-      <<interface>>
-    }   
-    class ToolEntity{
-    }
+        class ToolRepository { 
+        <<interface>>
+        }
+        class ToolPriceRepository { 
+        <<interface>>
+        }
+        class RentalRequestRepository { 
+        <<interface>>
+        }
+        class RentalAgreementRepository { 
+        <<interface>>
+        }   
+        class ToolEntity{
+        }
+        
+        class ToolPriceEntity{
+        }
+        
+        class RentalRequestEntity{
+        }
+        
+        class RentalAgreementEntity{
+        }
     
-    class ToolPriceEntity{
     }
-    
-    class RentalRequestEntity{
-    }
-    
-    class RentalAgreementEntity{
-    }
-    
-    }
+
     ToolRepository <-- RentalAgreementService
     ToolPriceRepository <-- RentalAgreementService
     RentalRequestRepository <-- RentalAgreementService
@@ -146,20 +168,6 @@ classDiagram
     IHoliday <|-- Weekend
     IHoliday <|-- ObserverableHoliday
     IHoliday: +isHoliday()
-    
-    class FourthJuly{
-        +isHoliday()
-    }
-    class LaborDay{
-        +isHoliday()
-    }
-    class Weekend{
-        +isHoliday()
-    }
-    class ObserverableHoliday{
-        +isHoliday()
-    }
-
     
 ```
 
