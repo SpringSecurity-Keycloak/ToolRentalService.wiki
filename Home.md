@@ -116,12 +116,16 @@ classDiagram
         }
         class RentalDurationService{
         }
+        class DateRangeDetails {
+        }
     }
 
     IRentalAgreementService <|-- RentalAgreementService
     RentalDurationService <-- RentalAgreementService
     Weekend <-- RentalDurationService
     ObserverableHoliday <-- RentalDurationService
+    DateRangeDetails <-- RentalDurationService
+    DateRangeDetails <-- RentalAgreementService
 
     
     IRentalAgreementService <-- AbstractController 
