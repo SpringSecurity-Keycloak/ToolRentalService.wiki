@@ -75,7 +75,9 @@ classDiagram
     ToolRentalAPI <-- ToolRentalPrice
     ToolRentalAPI <-- RentalRequest
     ToolRentalAPI <-- RentalAgreement
-    class Tool {
+    ToolRentalAPI <|-- AbstractController
+
+    class Tool{
     }
     class ToolRentalPrice{
     }
@@ -83,7 +85,14 @@ classDiagram
     }
     class RentalAgreement{
     }
+    class AbstractController{
+    }
+
+    IRentalAgreementService <|-- RentalAgreementService
+    class RentalAgreementService{
+    }
     
+    IRentalAgreementService <-- AbstractController 
 
     IHoliday <|-- FourthJuly
     IHoliday <|-- LaborDay
@@ -91,8 +100,6 @@ classDiagram
     IHoliday <|-- ObserverableHoliday
     IHoliday: +isHoliday()
     
-    
-
     class FourthJuly{
         +isHoliday()
     }
