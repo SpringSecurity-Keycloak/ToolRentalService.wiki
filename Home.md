@@ -65,7 +65,6 @@ The Class Diagram includes some classes auto-generated from the OpenApi specific
   * RentalAgreementRepository to persist rental agreements in the database
 
 ```mermaid
-
 ---
 title: ToolRentalService Class Diagram
 ---
@@ -119,11 +118,12 @@ classDiagram
         }
     }
 
+    IRentalAgreementService <|-- RentalAgreementService
     RentalDurationService <-- RentalAgreementService
     Weekend <-- RentalDurationService
     ObserverableHoliday <-- RentalDurationService
 
-    IRentalAgreementService <|-- RentalAgreementService
+    
     IRentalAgreementService <-- AbstractController 
     
     namespace PersistenceClasses {
@@ -167,6 +167,8 @@ classDiagram
     IHoliday <|-- LaborDay
     IHoliday <|-- Weekend
     IHoliday <|-- ObserverableHoliday
+    LaborDay <-- ObserverableHoliday
+    FourthJuly <-- ObserverableHoliday
     IHoliday: +isHoliday()
     
 ```
