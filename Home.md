@@ -94,6 +94,11 @@ classDiagram
     
     IRentalAgreementService <-- AbstractController 
 
+    ToolRepository <-- RentalAgreementService
+    ToolPriceRepository <-- RentalAgreementService
+    RentalRequestRepository <-- RentalAgreementService
+    RentalAgreementRepository <-- RentalAgreementService
+
     IHoliday <|-- FourthJuly
     IHoliday <|-- LaborDay
     IHoliday <|-- Weekend
