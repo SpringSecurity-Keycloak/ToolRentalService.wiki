@@ -18,14 +18,6 @@
                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#fetch-pricing-details-for-each-tool">Fetch pricing details for requested tool</a></li>
                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#checkout-a-tool-for-rental">Checkout requested tool for rental</a></li>
              </ul>
-          <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#openapi-specification">OpenApi Specification</a>
-             <ul>
-                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-openapi-specification">OpenAPI Specification</a></li>
-                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-all-available-tools">Request/Response for retrieving all tools available for rent</a></li>
-                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-fetch-pricing-details-for-a-tool-1">Request/Response for retrieving pricing details for a tool</a></li>
-                <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#sample-requestresponse-to-checkout-and-create-a-rental-agreement">Request/Response for creating a rental agreement</a></li>
-             </ul>
-          </li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki#error-handling">Error Handling</a></li>
         </ul>
       </td>
@@ -520,122 +512,7 @@ Please see [Checkout a tool for rental](https://github.com/SpringSecurity-Keyclo
 
 </details>
 
-### Sample Request/Response to fetch all available tools
-<details>
-<summary>Request to fetch all tools available for rent </summary>
 
-<p>The below curl command can be used to fetch all available tools</p>
-
-`curl --location 'http://localhost:3000/api/v1/tool' \
---header 'Accept: application/json'`
-
-</details>
-<details>
-<summary>Fetch All Available tools Response</Summary>
-
-<p> The service should respond back with the below json: </p>
-
-```json
-[
-    {
-        "code": "CHNS",
-        "type": "Chainsaw",
-        "brand": "Stihl"
-    },
-    {
-        "code": "LADW",
-        "type": "Ladder",
-        "brand": "Werner"
-    },
-    {
-        "code": "JAKD",
-        "type": "Jackhammer",
-        "brand": "DeWalt"
-    },
-    {
-        "code": "JAKR",
-        "type": "Jackhammer",
-        "brand": "Ridgid"
-    }
-]
-```
-
-</details>
-
-### Sample Request/Response to fetch pricing details for a tool
-<details>
-<summary>Request to fetch pricing details for a tool </summary>
-
-<p>The below curl command can be used to fetch all available tools</p>
-
-`curl --location --globoff '{{baseUrl}}/api/v1/tool/:CHNS/rentalprice' \
---header 'Accept: application/json'`
-
-</details>
-<details>
-<summary>Response to fetch pricing details for a tool </summary>
-
-```json
-{
-  "code": "CHNS",
-  "daily_charge": "2.99",
-  "holiday_charge": "true",
-  "weekend_charge": "false"
-}
-```
-</details>
-
-### Sample Request/Response to checkout and create a rental agreement
-
-<details>
-<summary>Request to checkout and create a rental agreement </summary>
-
-<p>The below curl command can be used to checkout and create a rental agreement </p>
-
-`curl --location --globoff '{{baseUrl}}/api/v1/tool/CHNS/checkout' \
---header 'Content-Type: application/json' \
---header 'Accept: application/json' \
---data '{
-  "checkout_date": "01/12/2024",
-   "rental_days_count": "10",
-   "tool_code": "CHNS",
-   "discount_percent": "10"
-}'`
-
-
-```json
-{
-  "checkout_date": "01/12/2024",
-   "rental_days_count": "10",
-   "tool_code": "CHNS",
-   "discount_percent": "10"
-}
-```
-
-</details>
-
-<details>
-<summary>Sample Response to checkout and create a rental agreement </summary>
-
-<p>The service should respond back with the below json </p>
-
-```json
-{
-    "tool_code": "CHNS",
-    "tool_type": "Chainsaw",
-    "tool_brand": "Stihl",
-    "rental_days": "10",
-    "checkout_date": "01/12/2024",
-    "due_date": "01/22/2024",
-    "daily_charge": 2.99,
-    "charge_days": 7,
-    "pre_discount_charge": 20.93,
-    "discount_percent": "10%",
-    "discount_amount": 2.09,
-    "final_charge": 18.84
-}
-```
-</details>
 
 The service responds with the below error codes for invalid inputs
 | Error Condition  | Response Code and Desciption |
