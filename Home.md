@@ -71,12 +71,28 @@ title: ToolRentalService Class Diagram
 ---
 classDiagram
    
+    ToolRentalAPI <-- Tool
+    ToolRentalAPI <-- ToolRentalPrice
+    ToolRentalAPI <-- RentalRequest
+    ToolRentalAPI <-- RentalAgreement
+    class Tool {
+    }
+    class ToolRentalPrice{
+    }
+    class RentalRequest{
+    }
+    class RentalAgreement{
+    }
+    
+
     IHoliday <|-- FourthJuly
     IHoliday <|-- LaborDay
     IHoliday <|-- Weekend
     IHoliday <|-- ObserverableHoliday
     IHoliday: +isHoliday()
     
+    
+
     class FourthJuly{
         +isHoliday()
     }
