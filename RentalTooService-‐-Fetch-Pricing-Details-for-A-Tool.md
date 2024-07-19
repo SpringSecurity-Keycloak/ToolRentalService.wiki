@@ -8,7 +8,7 @@
     <tr>
       <td> 
         <ul>
-          <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Get-All-Available-tools#overview">Overview</a></li>
+          <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Fetch-Pricing-Details-for-A-Tool#overview">Overview</a></li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Fetch-Pricing-Details-for-A-Tool#sample-requestresponse">Sample Request/Response</a></li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Fetch-Pricing-Details-for-A-Tool#sequence-diagram">Sequence Diagram</a></li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Fetch-Pricing-Details-for-A-Tool#exception">Exception</a></li>
