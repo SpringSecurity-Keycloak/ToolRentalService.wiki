@@ -189,6 +189,11 @@ public class ObservedHoliday implements IHoliday{
             new MemorialDay());
 ```
 
+## OpenAPI Specification
+
+The OpenAPI specification for this service is available [here](https://raw.githubusercontent.com/SpringSecurity-Keycloak/ToolRentalService/master/src/main/resources/openapi.yaml)
+
+
 ### Supported Operations
 The below operations are supported by this service
 
@@ -203,10 +208,6 @@ Please see [Fetch Pricing Details for each Tool](https://github.com/SpringSecuri
 #### Checkout a tool for rental
 
 Please see [Checkout a tool for rental](https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Checkout-a-tool-for-rent)
-
-## OpenAPI Specification
-
-The OpenAPI specification for this service is available [here](https://raw.githubusercontent.com/SpringSecurity-Keycloak/ToolRentalService/master/src/main/resources/openapi.yaml)
 
 ## Error Handling
 * All business errors should be wrapped in an `ValidationException` class
