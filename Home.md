@@ -191,7 +191,7 @@ public class ObservedHoliday implements IHoliday{
 
 ## OpenAPI Specification
 
-The OpenAPI specification for this service is available [here](https://raw.githubusercontent.com/SpringSecurity-Keycloak/ToolRentalService/master/src/main/resources/openapi.yaml)
+The OpenAPI specification for this service is available [here](https://editor.swagger.io/?url=https://raw.githubusercontent.com/SpringSecurity-Keycloak/ToolRentalService/master/src/main/resources/openapi.yaml)
 
 
 ### Supported Operations
