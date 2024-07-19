@@ -208,15 +208,6 @@ Please see [Checkout a tool for rental](https://github.com/SpringSecurity-Keyclo
 
 The OpenAPI specification for this service is available [here](https://raw.githubusercontent.com/SpringSecurity-Keycloak/ToolRentalService/master/src/main/resources/openapi.yaml)
 
-
-The service responds with the below error codes for invalid inputs
-| Error Condition  | Response Code and Desciption |
-| ------------- | ------------- |
-| Unknown Tool Code  | Http 400 Bad Request Invalid tool code  |
-| Invalid or missing checkout date  | Http 400 Bad Request Invalid or missing checkout date  |
-| Invalid discount percent  | Http 400 Bad Request Invalid discount %. Please enter a value between 0-100  |
-
-
 ## Error Handling
 * All business errors should be wrapped in an `ValidationException` class
 * Communicate business exception as HTTP 400 Bad Request
