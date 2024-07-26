@@ -110,7 +110,7 @@ sequenceDiagram
 
 ```
 ## Algorithm
-![image](https://github.com/user-attachments/assets/f7e8fb38-5410-4ae9-b21b-d1fb12743fdf)
+![image](https://github.com/user-attachments/assets/64e304ec-cc6d-46f6-aba9-3ad36749e9f6)
 
 
 ## Exception
