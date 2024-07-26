@@ -110,16 +110,9 @@ sequenceDiagram
 
 ```
 ## Algorithm
-```mermaid
-flowchart TD
-    A[Controller] -->|1.Checkout| B(RentalAgreementService)
-    B --> |2.Calculate Rental Dates |C(RentalDurationService)
-    C -->| 3. create|D(LocalDate)
-    D -->|4.Stream dates |E(RentalDateDetails)
-    E --> |5.For each date, update holiday, weekend, weekday count| E
-    B --> |6. calculate price| B
+![image](https://github.com/user-attachments/assets/f7e8fb38-5410-4ae9-b21b-d1fb12743fdf)
 
-```
+
 ## Exception
 
 The service responds with the below error codes for invalid inputs. These error codes are wrapped in a ValidationException
