@@ -11,6 +11,7 @@
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Checkout-a-tool-for-rent#overview">Overview</a></li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Checkout-a-tool-for-rent#sample-requestresponse">Sample Request/Response</a></li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Checkout-a-tool-for-rent#sequence-diagram">Sequence Diagram</a></li>
+<li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Checkout-a-tool-for-rent#algorithm">Algorithm</a></li>
           <li><a href="https://github.com/SpringSecurity-Keycloak/ToolRentalService/wiki/RentalTooService-%E2%80%90-Checkout-a-tool-for-rent#exception">Exception</a></li>
         </ul>
       </td>
